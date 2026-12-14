@@ -1,0 +1,46 @@
+/* Simple styling for the UJ Drives six-page website */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #182334; background: #f7f9fc; line-height: 1.6; }
+a { color: #2457e6; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.top-note { margin: 0; padding: 7px 5%; color: white; background: #101c2c; font-size: 14px; }
+.navbar { padding: 18px 5%; display: flex; align-items: center; justify-content: space-between; gap: 20px; background: white; border-bottom: 1px solid #e5eaf1; }
+.logo { font-size: 24px; font-weight: bold; color: #101c2c; letter-spacing: 1px; }
+.logo span { color: #2457e6; }
+.nav-links { display: flex; flex-wrap: wrap; gap: 18px; }
+.nav-links a { color: #263449; font-weight: bold; }
+.nav-links .active { color: #2457e6; }
+.hero { padding: 55px 7%; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 35px; background: #eaf0fa; }
+.hero h1 { font-size: clamp(36px, 5vw, 60px); line-height: 1.1; margin: 8px 0 15px; }
+.hero h1 span, .eyebrow { color: #2457e6; }
+.hero img { width: 100%; max-height: 360px; object-fit: cover; border-radius: 12px; }
+.eyebrow { font-weight: bold; text-transform: uppercase; letter-spacing: 2px; }
+.button { display: inline-block; border: 0; border-radius: 6px; padding: 12px 20px; background: #2457e6; color: white; font-weight: bold; cursor: pointer; margin-top: 10px; }
+.button:hover { background: #173fae; text-decoration: none; }
+.content { max-width: 1100px; margin: auto; padding: 45px 24px; }
+.content > h2, .page-heading h1 { margin-top: 0; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 22px; margin-top: 25px; }
+.card { padding: 15px; background: white; border: 1px solid #e5eaf1; border-radius: 10px; }
+.card img { width: 100%; height: 160px; object-fit: cover; border-radius: 7px; }
+.card h3, .card h2 { margin-bottom: 5px; }
+.callout { padding: 35px 7%; text-align: center; background: #101c2c; color: white; }
+.button.light { background: white; color: #101c2c; }
+.page-heading { padding: 45px 7%; background: #eaf0fa; }
+.page-heading h1 { font-size: 40px; margin-bottom: 5px; }
+.notice { padding: 12px; background: #fff7df; border-left: 4px solid #e4ae32; }
+.details article, .about { display: grid; grid-template-columns: minmax(220px, 1fr) 1.2fr; gap: 25px; align-items: center; margin-bottom: 30px; }
+.details img, .about img { width: 100%; border-radius: 10px; }
+.booking-form { max-width: 650px; padding: 25px; margin: auto; background: white; border: 1px solid #e5eaf1; border-radius: 10px; }
+.booking-form label { display: block; margin: 12px 0 5px; font-weight: bold; }
+.booking-form input, .booking-form select, .booking-form textarea { width: 100%; padding: 11px; border: 1px solid #cbd4e0; border-radius: 5px; font: inherit; }
+.contact-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 35px; align-items: start; }
+footer { padding: 30px 6%; text-align: center; color: #eaf0fa; background: #101c2c; }
+footer h3 { margin-top: 0; color: white; }
+footer small { color: #b9c5d5; }
+@media (max-width: 700px) {
+  .navbar { align-items: flex-start; flex-direction: column; }
+  .nav-links { gap: 10px 15px; }
+  .hero, .details article, .about, .contact-grid { grid-template-columns: 1fr; }
+  .hero { padding: 35px 6%; }
+  .hero img { max-height: 240px; }
+}
