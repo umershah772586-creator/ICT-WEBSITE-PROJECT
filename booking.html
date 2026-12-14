@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking | UJ Drives</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <p class="top-note">UJ Drives — Car rentals in Islamabad & Rawalpindi</p>
+  <nav class="navbar">
+    <a class="logo" href="index.html">UJ <span>DRIVES</span></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a><a href="fleet.html">Our Fleet</a>
+      <a href="car-details.html">Car Details</a><a class="active" href="booking.html">Booking</a>
+      <a href="about.html">About</a><a href="contact.html">Contact</a>
+    </div>
+  </nav>
+</header>
+<main>
+<section class="page-heading"><h1>Book a Car</h1><p>Fill in this form to make a sample booking request.</p></section>
+<section class="content"><form class="booking-form" action="#submitted" method="get">
+  <label for="name">Full name</label><input id="name" name="name" type="text" placeholder="Enter your name" required>
+  <label for="phone">Phone number</label><input id="phone" name="phone" type="tel" placeholder="03XX XXXXXXX" required>
+  <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com">
+  <label for="car">Choose a car</label><select id="car" name="car" required><option value="">Select a vehicle</option><option>Suzuki Swift</option><option>Kia Sportage</option><option>Hyundai Tucson</option><option>Toyota Fortuner</option></select>
+  <label for="pickup">Pickup location</label><input id="pickup" name="pickup" type="text" placeholder="Islamabad" required>
+  <label for="date">Pickup date</label><input id="date" name="date" type="date" required>
+  <label for="message">Additional details</label><textarea id="message" name="message" rows="4" placeholder="Write your request"></textarea>
+  <button class="button" type="submit">Send request</button><p id="submitted" class="notice">Demo form submitted. No real booking is created.</p>
+</form></section>
+</main>
+<footer><h3>UJ Drives</h3><p>Simple and comfortable car rentals for your everyday journeys.</p><p>Email: hello@ujdrives.example | Phone: +92 51 555 0123</p><small>© 2026 UJ Drives — Student website project.</small></footer>
+</body>
+</html>
